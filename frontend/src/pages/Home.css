@@ -1,0 +1,82 @@
+.home-page {
+  width: 100%;
+}
+
+.overview-section {
+  padding: 3rem 2rem;
+  background: #f8fafc;
+}
+
+.overview-content {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.overview-logo {
+  width: 100%;
+  max-width: 320px;
+  display: block;
+  margin: 0 auto;
+}
+
+.overview-right h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+.start-btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.8rem 1.2rem;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 999px;
+}
+
+.features-section {
+  padding: 3rem 2rem;
+  background-size: cover;
+  background-position: center;
+}
+
+.features-overlay {
+  max-width: 1100px;
+  margin: 0 auto;
+  background: rgba(15, 23, 42, 0.82);
+  color: white;
+  padding: 2rem;
+  border-radius: 1rem;
+}
+
+.features-grid,
+.workflow-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.feature-card,
+.workflow-card {
+  background: rgba(255,255,255,0.08);
+  padding: 1rem;
+  border-radius: 0.75rem;
+}
+
+.workflow-section {
+  padding: 3rem 2rem;
+  background: #fff;
+}
+
+@media (max-width: 768px) {
+  .overview-content,
+  .features-grid,
+  .workflow-grid {
+    grid-template-columns: 1fr;
+  }
+}

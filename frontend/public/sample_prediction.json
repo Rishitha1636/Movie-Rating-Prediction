@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "movie_name": "3 Idiots",
+    "genre": "Comedy, Drama",
+    "director": "Rajkumar Hirani",
+    "actor_1": "Aamir Khan",
+    "duration": 170,
+    "votes": 400000,
+    "year": 2009,
+    "predicted_rating": 8.41,
+    "rating_category": "Excellent"
+  },
+  {
+    "id": 2,
+    "movie_name": "Dangal",
+    "genre": "Biography, Drama, Sport",
+    "director": "Nitesh Tiwari",
+    "actor_1": "Aamir Khan",
+    "duration": 161,
+    "votes": 210000,
+    "year": 2016,
+    "predicted_rating": 8.32,
+    "rating_category": "Excellent"
+  },
+  {
+    "id": 3,
+    "movie_name": "Andhadhun",
+    "genre": "Crime, Mystery, Thriller",
+    "director": "Sriram Raghavan",
+    "actor_1": "Ayushmann Khurrana",
+    "duration": 139,
+    "votes": 110000,
+    "year": 2018,
+    "predicted_rating": 8.20,
+    "rating_category": "Excellent"
+  },
+  {
+    "id": 4,
+    "movie_name": "Article 15",
+    "genre": "Crime, Drama",
+    "director": "Anubhav Sinha",
+    "actor_1": "Ayushmann Khurrana",
+    "duration": 130,
+    "votes": 36000,
+    "year": 2019,
+    "predicted_rating": 8.05,
+    "rating_category": "Excellent"
+  },
+  {
+    "id": 5,
+    "movie_name": "Gully Boy",
+    "genre": "Drama, Music",
+    "director": "Zoya Akhtar",
+    "actor_1": "Ranveer Singh",
+    "duration": 154,
+    "votes": 42000,
+    "year": 2019,
+    "predicted_rating": 7.95,
+    "rating_category": "Very Good"
+  },
+  {
+    "id": 6,
+    "movie_name": "PK",
+    "genre": "Comedy, Drama, Sci-Fi",
+    "director": "Rajkumar Hirani",
+    "actor_1": "Aamir Khan",
+    "duration": 153,
+    "votes": 195000,
+    "year": 2014,
+    "predicted_rating": 8.12,
+    "rating_category": "Excellent"
+  },
+  {
+    "id": 7,
+    "movie_name": "Barfi!",
+    "genre": "Comedy, Drama, Romance",
+    "director": "Anurag Basu",
+    "actor_1": "Ranbir Kapoor",
+    "duration": 151,
+    "votes": 85000,
+    "year": 2012,
+    "predicted_rating": 8.01,
+    "rating_category": "Excellent"
+  },
+  {
+    "id": 8,
+    "movie_name": "Lagaan",
+    "genre": "Drama, Musical, Sport",
+    "director": "Ashutosh Gowariker",
+    "actor_1": "Aamir Khan",
+    "duration": 224,
+    "votes": 120000,
+    "year": 2001,
+    "predicted_rating": 8.28,
+    "rating_category": "Excellent"
+  },
+  {
+    "id": 9,
+    "movie_name": "Taare Zameen Par",
+    "genre": "Drama, Family",
+    "director": "Aamir Khan",
+    "actor_1": "Darsheel Safary",
+    "duration": 165,
+    "votes": 215000,
+    "year": 2007,
+    "predicted_rating": 8.35,
+    "rating_category": "Excellent"
+  },
+  {
+    "id": 10,
+    "movie_name": "Drishyam",
+    "genre": "Crime, Drama, Thriller",
+    "director": "Nishikant Kamat",
+    "actor_1": "Ajay Devgn",
+    "duration": 163,
+    "votes": 98000,
+    "year": 2015,
+    "predicted_rating": 8.09,
+    "rating_category": "Excellent"
+  }
+]

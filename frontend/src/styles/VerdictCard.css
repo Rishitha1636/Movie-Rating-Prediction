@@ -1,0 +1,185 @@
+.verdict-card {
+  width: 100%;
+  max-width: 550px;
+
+  background: rgba(36, 19, 24, 0.95);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 24px;
+
+  padding: 32px;
+
+  text-align: center;
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.25),
+    0 0 25px rgba(240, 195, 107, 0.08);
+
+  animation: verdictFadeIn 0.5s ease;
+}
+
+.verdict-icon {
+  width: 90px;
+  height: 90px;
+
+  margin: 0 auto 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  border: 3px solid;
+
+  font-size: 2.5rem;
+
+  background: rgba(255, 255, 255, 0.03);
+
+  transition: all 0.3s ease;
+}
+
+.verdict-card:hover .verdict-icon {
+  transform: scale(1.05);
+}
+
+.verdict-title {
+  font-size: 2rem;
+  font-weight: 700;
+
+  margin-bottom: 14px;
+}
+
+.verdict-description {
+  color: #c9b9a8;
+
+  font-size: 1rem;
+
+  line-height: 1.8;
+
+  margin-bottom: 28px;
+}
+
+.verdict-rating {
+  background: rgba(255, 255, 255, 0.04);
+
+  border: 1px solid rgba(255, 255, 255, 0.06);
+
+  border-radius: 16px;
+
+  padding: 18px;
+}
+
+.verdict-rating span {
+  display: block;
+
+  color: #c9b9a8;
+
+  font-size: 0.9rem;
+
+  margin-bottom: 8px;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+}
+
+.verdict-rating strong {
+  display: block;
+
+  font-size: 2rem;
+
+  font-weight: 800;
+}
+
+.verdict-extra {
+  margin-top: 24px;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 12px;
+}
+
+.verdict-extra-item {
+  background: rgba(255, 255, 255, 0.04);
+
+  border-radius: 12px;
+
+  padding: 14px;
+}
+
+.verdict-extra-item span {
+  display: block;
+
+  color: #c9b9a8;
+
+  font-size: 0.8rem;
+
+  margin-bottom: 6px;
+}
+
+.verdict-extra-item strong {
+  color: #f4e9da;
+
+  font-size: 1rem;
+}
+
+@keyframes verdictFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .verdict-card {
+    padding: 24px;
+  }
+
+  .verdict-icon {
+    width: 75px;
+    height: 75px;
+    font-size: 2rem;
+  }
+
+  .verdict-title {
+    font-size: 1.6rem;
+  }
+
+  .verdict-description {
+    font-size: 0.95rem;
+  }
+
+  .verdict-rating strong {
+    font-size: 1.6rem;
+  }
+
+  .verdict-extra {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .verdict-card {
+    padding: 20px;
+  }
+
+  .verdict-title {
+    font-size: 1.4rem;
+  }
+
+  .verdict-description {
+    font-size: 0.9rem;
+  }
+
+  .verdict-rating strong {
+    font-size: 1.4rem;
+  }
+}

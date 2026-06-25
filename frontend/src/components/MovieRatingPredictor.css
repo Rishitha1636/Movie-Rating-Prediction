@@ -1,0 +1,39 @@
+.predictor-page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.predictor-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.predictor-badge {
+  display: inline-block;
+  margin-bottom: 1rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  color: #64748b;
+}
+
+.predictor-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.predictor-form,
+.predictor-result {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.07);
+}
+
+@media (max-width: 900px) {
+  .predictor-layout {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: movie-rating-backend
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    plan: free
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+
+  - type: web
+    name: movie-rating-frontend
+    runtime: node
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    startCommand: npm run preview -- --host 0.0.0.0 --port $PORT
+    plan: free
+    envVars:
+      - key: VITE_API_URL
+        value: https://movie-rating-backend.onrender.com

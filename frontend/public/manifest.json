@@ -1,0 +1,35 @@
+{
+  "short_name": "MovieRating",
+  "name": "Movie Rating Prediction",
+  "description": "AI-powered Movie Rating Prediction using Machine Learning",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#7c3aed",
+  "background_color": "#020617",
+  "scope": "/",
+  "lang": "en",
+  "categories": [
+    "education",
+    "productivity",
+    "entertainment",
+    "technology"
+  ]
+}

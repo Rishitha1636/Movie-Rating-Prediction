@@ -1,0 +1,15 @@
+.prediction-gauge {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.prediction-gauge__value {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #2563eb;
+}
+
+.prediction-gauge__label {
+  color: #475569;
+}
